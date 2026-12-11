@@ -1,5 +1,11 @@
 # Detroit Commons
 
+## Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under [`plugins/detroit-commons`](https://github.com/detroit/detroit/tree/master/plugins/detroit-commons).
+This repository is archived.
+
 [Website](http://detroit.github.com) /
 [Development](http://github.com/commons)
 
